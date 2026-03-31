@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Model Weights
+models/
+huggingface/
+
+# Generated Artifacts
+*.png
+*.jpg
+*.jpeg
+generated_image.png
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
